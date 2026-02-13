@@ -1,0 +1,1 @@
+[{"name":"hot-reloader","duration":87,"timestamp":107623627276,"id":3,"tags":{"version":"16.1.6"},"startTime":1770980304567,"traceId":"538c303dcd12f816"},{"name":"compile-path","duration":321047,"timestamp":107623771746,"id":4,"tags":{"trigger":"middleware"},"startTime":1770980304712,"traceId":"538c303dcd12f816"}]
